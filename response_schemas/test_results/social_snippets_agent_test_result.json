@@ -1,0 +1,43 @@
+{
+  "agent_name": "Social Snippets Agent",
+  "agent_id": "6971bb0a1d92f5e2dd22ba68",
+  "test_message": "Create platform-specific social media posts about AI in Healthcare 2025",
+  "expected_purpose": "social_content",
+  "timestamp": "2026-01-22T05:55:26.114671",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "x_post": "AI is set to revolutionize healthcare by 2025\u2014think faster diagnoses, personalized treatment & smarter workflows. Are we ready for this next leap? How will it impact patient care? #AIinHealthcare #HealthTech",
+      "x_character_count": 208,
+      "linkedin_post": "Exciting changes are on the horizon for healthcare as AI advances rapidly towards 2025. From streamlining diagnoses to providing tailored treatment plans, AI is transforming how healthcare professionals make decisions. Recent studies suggest over 70% of hospitals worldwide plan to implement AI-driven tools within the next two years, enhancing both efficiency and patient outcomes. Yet adoption comes with challenges: data privacy, bias in algorithms, and the need for ongoing staff training all require careful navigation. As the industry evolves, leaders must foster collaboration between technology and medicine to ensure both safety and innovation. What strategies should organizations prioritize in this AI-driven future? Share your thoughts below.\n\n#AIinHealthcare #HealthcareInnovation #DigitalHealth #FutureofMedicine",
+      "linkedin_word_count": 129,
+      "reddit_post": "AI in healthcare is moving faster than ever, and by 2025 we could see some seriously game-changing advances. From smarter diagnostic tools that catch diseases earlier, to personalized medicine powered by data, and even AI-driven hospital operations that could cut wait times\u2014there\u2019s no shortage of big promises. But as these technologies roll out, we\u2019ve got to face real questions about data privacy, algorithmic bias (like making sure AI doesn\u2019t miss important symptoms for certain groups), and the need to retrain healthcare workers so nobody\u2019s left behind. It\u2019s easy to get swept up in the hype, but what changes are you most excited\u2014or worried\u2014about as AI takes a bigger role in healthcare? How can we make sure these tools work for everyone?",
+      "reddit_word_count": 138,
+      "suggested_hashtags": {
+        "x": [
+          "#AIinHealthcare",
+          "#HealthTech"
+        ],
+        "linkedin": [
+          "#AIinHealthcare",
+          "#HealthcareInnovation",
+          "#DigitalHealth",
+          "#FutureofMedicine"
+        ],
+        "reddit": [
+          "r/healthcare",
+          "r/ArtificialIntelligence",
+          "r/Futurology"
+        ]
+      },
+      "engagement_tips": "On X, post during peak healthcare and tech discussion hours\u2014use a question to prompt replies. On LinkedIn, engage with thought leaders by tagging and sharing industry stats; encourage discussion in comments. On Reddit, focus on open-ended, thoughtful discussion\u2014respond to comments to build trust."
+    },
+    "metadata": {
+      "agent_name": "Social Snippets Agent",
+      "timestamp": "2024-06-14T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"x_post\": \"AI is set to revolutionize healthcare by 2025\u2014think faster diagnoses, personalized treatment & smarter workflows. Are we ready for this next leap? How will it impact patient care? #AIinHealthcare #HealthTech\",\n    \"x_character_count\": 208,\n    \"linkedin_post\": \"Exciting changes are on the horizon for healthcare as AI advances rapidly towards 2025. From streamlining diagnoses to providing tailored treatment plans, AI is transforming how healthcare professionals make decisions. Recent studies suggest over 70% of hospitals worldwide plan to implement AI-driven tools within the next two years, enhancing both efficiency and patient outcomes. Yet adoption comes with challenges: data privacy, bias in algorithms, and the need for ongoing staff training all require careful navigation. As the industry evolves, leaders must foster collaboration between technology and medicine to ensure both safety and innovation. What strategies should organizations prioritize in this AI-driven future? Share your thoughts below.\\n\\n#AIinHealthcare #HealthcareInnovation #DigitalHealth #FutureofMedicine\",\n    \"linkedin_word_count\": 129,\n    \"reddit_post\": \"AI in healthcare is moving faster than ever, and by 2025 we could see some seriously game-changing advances. From smarter diagnostic tools that catch diseases earlier, to personalized medicine powered by data, and even AI-driven hospital operations that could cut wait times\u2014there\u2019s no shortage of big promises. But as these technologies roll out, we\u2019ve got to face real questions about data privacy, algorithmic bias (like making sure AI doesn\u2019t miss important symptoms for certain groups), and the need to retrain healthcare workers so nobody\u2019s left behind. It\u2019s easy to get swept up in the hype, but what changes are you most excited\u2014or worried\u2014about as AI takes a bigger role in healthcare? How can we make sure these tools work for everyone?\",\n    \"reddit_word_count\": 138,\n    \"suggested_hashtags\": {\n      \"x\": [\"#AIinHealthcare\", \"#HealthTech\"],\n      \"linkedin\": [\"#AIinHealthcare\", \"#HealthcareInnovation\", \"#DigitalHealth\", \"#FutureofMedicine\"],\n      \"reddit\": [\"r/healthcare\", \"r/ArtificialIntelligence\", \"r/Futurology\"]\n    },\n    \"engagement_tips\": \"On X, post during peak healthcare and tech discussion hours\u2014use a question to prompt replies. On LinkedIn, engage with thought leaders by tagging and sharing industry stats; encourage discussion in comments. On Reddit, focus on open-ended, thoughtful discussion\u2014respond to comments to build trust.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Social Snippets Agent\",\n    \"timestamp\": \"2024-06-14T12:00:00Z\"\n  }\n}"
+}

@@ -1,0 +1,128 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "6971bab71d92f5e2dd22ba60",
+  "agent_purpose": "research",
+  "description": "Research agent that gathers current facts, trends, statistics, and key talking points for content creation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "topic": "string",
+      "key_findings": [
+        "string"
+      ],
+      "trends": [
+        "string"
+      ],
+      "statistics": [
+        "string"
+      ],
+      "talking_points": [
+        "string"
+      ],
+      "sources": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "topic": "AI in Healthcare 2025",
+      "key_findings": [
+        "AI is projected to reduce healthcare costs by $150 billion per year by 2026 through improved automation and efficiency.",
+        "By 2025, AI-driven diagnostics tools are expected to achieve 90% accuracy in detecting diseases, improving early intervention strategies.",
+        "Telemedicine and AI integration is forecasted to increase by 70%, expanding access to healthcare in rural and underserved areas.",
+        "AI applications in drug discovery are anticipated to cut the development time by 30%, leading to faster delivery of medications to the market.",
+        "AI's role in personalized medicine is expected to grow, with 50% of new drugs being developed using AI in their formulation by 2025."
+      ],
+      "trends": [
+        "Increased use of AI for predictive analytics to improve patient outcomes.",
+        "Growth of AI-powered remote monitoring devices for chronic disease management.",
+        "Expansion of AI in radiology and imaging diagnosis for precision medicine.",
+        "Integration of natural language processing (NLP) in electronic health records (EHRs) for streamlined documentation.",
+        "Enhanced focus on data privacy and security measures as AI adoption grows."
+      ],
+      "statistics": [
+        "According to a report by Accenture, AI applications could save the U.S. healthcare economy $150 billion annually by 2026.",
+        "A study by Frost & Sullivan predicts that the AI healthcare market will reach $6.6 billion by 2025.",
+        "The Global AI in Healthcare market size was valued at $10.4 billion in 2020 and is expected to expand at a CAGR of 41.4% from 2021 to 2028 (Grand View Research).",
+        "Research from Deloitte shows that more than 80% of healthcare executives believe AI will play a significant role in healthcare in the next 5 years.",
+        "A survey conducted by McKinsey indicates that approximately 60% of organizations are planning to adopt AI solutions in healthcare by 2025."
+      ],
+      "talking_points": [
+        "Discuss how AI can enhance patient care and the efficiency of healthcare systems.",
+        "Explore the ethical implications of AI in healthcare, including bias and data privacy.",
+        "Highlight case studies where AI has successfully improved healthcare outcomes.",
+        "Examine the collaborative potential between AI technologies and healthcare professionals.",
+        "Analyze the challenges facing AI integration in healthcare infrastructure."
+      ],
+      "sources": [
+        "https://www.accenture.com/us-en/insights/health/ai-healthcare",
+        "https://www.frost.com/frost-perspectives/ai-in-healthcare/",
+        "https://www.grandviewresearch.com/industry-analysis/ai-in-healthcare-market",
+        "https://www2.deloitte.com/us/en/insights/industry/health-care/health-care-ai.html",
+        "https://www.mckinsey.com/industries/healthcare/our-insights/the-promise-of-ai-in-healthcare"
+      ],
+      "summary": "By 2025, AI is expected to play a transformative role in healthcare, driving cost reductions, enhancing diagnostics accuracy, and improving patient outcomes through innovative applications and deeper integration into healthcare systems. Continuous advancements in AI will likely reshape drug discovery, telemedicine, and personalized medicine, while ethical and operational challenges remain crucial to address."
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-03T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-22T05:54:40.226607",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "topic": "AI in Healthcare 2025",
+      "key_findings": [
+        "AI is projected to reduce healthcare costs by $150 billion per year by 2026 through improved automation and efficiency.",
+        "By 2025, AI-driven diagnostics tools are expected to achieve 90% accuracy in detecting diseases, improving early intervention strategies.",
+        "Telemedicine and AI integration is forecasted to increase by 70%, expanding access to healthcare in rural and underserved areas.",
+        "AI applications in drug discovery are anticipated to cut the development time by 30%, leading to faster delivery of medications to the market.",
+        "AI's role in personalized medicine is expected to grow, with 50% of new drugs being developed using AI in their formulation by 2025."
+      ],
+      "trends": [
+        "Increased use of AI for predictive analytics to improve patient outcomes.",
+        "Growth of AI-powered remote monitoring devices for chronic disease management.",
+        "Expansion of AI in radiology and imaging diagnosis for precision medicine.",
+        "Integration of natural language processing (NLP) in electronic health records (EHRs) for streamlined documentation.",
+        "Enhanced focus on data privacy and security measures as AI adoption grows."
+      ],
+      "statistics": [
+        "According to a report by Accenture, AI applications could save the U.S. healthcare economy $150 billion annually by 2026.",
+        "A study by Frost & Sullivan predicts that the AI healthcare market will reach $6.6 billion by 2025.",
+        "The Global AI in Healthcare market size was valued at $10.4 billion in 2020 and is expected to expand at a CAGR of 41.4% from 2021 to 2028 (Grand View Research).",
+        "Research from Deloitte shows that more than 80% of healthcare executives believe AI will play a significant role in healthcare in the next 5 years.",
+        "A survey conducted by McKinsey indicates that approximately 60% of organizations are planning to adopt AI solutions in healthcare by 2025."
+      ],
+      "talking_points": [
+        "Discuss how AI can enhance patient care and the efficiency of healthcare systems.",
+        "Explore the ethical implications of AI in healthcare, including bias and data privacy.",
+        "Highlight case studies where AI has successfully improved healthcare outcomes.",
+        "Examine the collaborative potential between AI technologies and healthcare professionals.",
+        "Analyze the challenges facing AI integration in healthcare infrastructure."
+      ],
+      "sources": [
+        "https://www.accenture.com/us-en/insights/health/ai-healthcare",
+        "https://www.frost.com/frost-perspectives/ai-in-healthcare/",
+        "https://www.grandviewresearch.com/industry-analysis/ai-in-healthcare-market",
+        "https://www2.deloitte.com/us/en/insights/industry/health-care/health-care-ai.html",
+        "https://www.mckinsey.com/industries/healthcare/our-insights/the-promise-of-ai-in-healthcare"
+      ],
+      "summary": "By 2025, AI is expected to play a transformative role in healthcare, driving cost reductions, enhancing diagnostics accuracy, and improving patient outcomes through innovative applications and deeper integration into healthcare systems. Continuous advancements in AI will likely reshape drug discovery, telemedicine, and personalized medicine, while ethical and operational challenges remain crucial to address."
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-03T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,39 @@
+{
+  "workflow_status": "complete",
+  "agents_created": 4,
+  "manager_agent": {
+    "agent_id": "6971bb2ed6d0dcaec11193ff",
+    "name": "Content Coordinator",
+    "status": "active"
+  },
+  "sub_agents": [
+    {
+      "agent_id": "6971bab71d92f5e2dd22ba60",
+      "name": "Research Agent",
+      "status": "active",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "agent_id": "6971badbd6d0dcaec11193fb",
+      "name": "Blog Writer Agent",
+      "status": "active",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "agent_id": "6971bb0a1d92f5e2dd22ba68",
+      "name": "Social Snippets Agent",
+      "status": "active",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    }
+  ],
+  "response_schemas": [
+    "response_schemas/content_coordinator_response.json",
+    "response_schemas/research_agent_response.json",
+    "response_schemas/blog_writer_agent_response.json",
+    "response_schemas/social_snippets_agent_response.json"
+  ],
+  "last_updated": "2026-01-22T00:00:00Z"
+}
